@@ -4,15 +4,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yangcongwei233&label=Profile views&color=0e75b6&style=flat" alt="yangcongwei233" /> </p>
 
-- 🔭 I'm currently working on **Multi-Motor Servo System Control and Reinforcement Learning for Locomotion**
+- 🔭 I'm currently working on **Multi-Motor Servo System Control and Reinforcement Learning for Humanoid**
 
-- 🌱 I'm currently learning **Robot Dynamics, Robot Kinematics including Forward and Inverse Kinematics,AMP, and LLMs**
+- 🌱 I'm currently learning **Behavior Foundation Model**
 
-- 👯 I'm looking to collaborate on **Humanoid robot control, learning-based locomotion, AMP, and LLM for robotics**
+- 👯 I'm looking to collaborate on **Humanoid robot control, learning-based locomotion, AMP, and Mimic for robotics**
 
-- 🤝 I'm looking for help with **Research guidance on humanoid locomotion, AMP, and embodied AI**
-
-- 💬 Ask me about **Humanoid robot control, robot dynamics and kinematics, RL-based locomotion, and LLM for robotics**
+- 💬 Ask me about **Humanoid robot control, robot dynamics and kinematics, RL-based locomotion, and Mimic for robotics**
 
 - 📫 How to reach me **yangcongwei52@gmail.com**
 
